@@ -10,22 +10,22 @@ The repository contains no Nintendo or YouTube executable. Only the original 653
 
 | Item | Value |
 | --- | --- |
-| YouTube version | v4 |
-| Title ID | `01003A400C3DA000` |
-| Build ID | `825C18BBF5008500091842636FC2D8DE` |
-| Original NSO SHA-256 | `33f71d01f6d581cd6148ceb97b2829e211460b69d61db03ede050c1045eda2e2` |
-| IPS32 SHA-256 | `1e646449489b3b59475481fcc4f8db84a521458c250f810bf7519a6914ff2bcf` |
+| YouTube version | Patched 2.0.0 (v26214) |
+| Title ID | `05003A400C3DA000` |
+| Build ID | `00000000000000000000000000000000` |
+| Original NSO SHA-256 | `e45a0fa3e9eae411d1c8bfe73912018a1d5a7a4881d48048f8a94c53cb731014` |
+| IPS32 SHA-256 | `ffaca67689d422cf70e160fc898d31fc857dde19dc6924c593868ec006de7221` |
 
 ## Install
 
-1. Download the Atmosphère ZIP from the [latest release](https://github.com/mikey820/switch-youtube-adblock/releases/latest).
+1. Download the Atmosphère ZIP from the [latest release](https://github.com/theGreat99corn/switch-youtube-adblock-on-patched/releases/latest).
 2. Extract the ZIP to the root of your Switch SD card.
 3. Boot Atmosphère and launch YouTube.
 
 The installed patch should be at:
 
 ```text
-SD:/atmosphere/exefs_patches/YouTubeAdBlock/825C18BBF5008500091842636FC2D8DE.ips
+SD:/atmosphere/exefs_patches/YouTubeAdBlock/.ips
 ```
 
 ## Updates

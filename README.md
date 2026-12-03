@@ -1,4 +1,4 @@
-## Please star the repo if you find the project useful! :)
+## Thank You mikey820 for your Wonderful Work! Feel free to use it as you like!!
 
 # Nintendo Switch YouTube ad-block patch
 
